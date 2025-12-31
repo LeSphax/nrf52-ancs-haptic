@@ -1,0 +1,17 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Arduino IDE
+*.elf
+*.hex
+*.bin
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
