@@ -1,0 +1,2 @@
+source /Users/sebastien/source/haptics/build/bootloader/gdbinit/symbols
+source /Users/sebastien/source/haptics/build/bootloader/gdbinit/connect
